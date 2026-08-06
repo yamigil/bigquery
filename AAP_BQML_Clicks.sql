@@ -1,5 +1,6 @@
   # Visualize the time series you want to forecast
   #standardSQL
+  # This is the query to retrieve the latest results
 SELECT
   date,
   SUM(clicks_to_forecast) AS total_visits
